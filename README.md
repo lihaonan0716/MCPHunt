@@ -1,4 +1,22 @@
-# MCPHunt: An Evaluation Framework for Cross-Boundary Data Propagation in Multi-Server MCP Agents
+<div align="center">
+
+<h1>MCPHunt: An Evaluation Framework for Cross-Boundary Data Propagation in Multi-Server MCP Agents</h1>
+
+<p><strong>🔥 NeurIPS 2026 (Evaluations &amp; Datasets Track) 🔥</strong></p>
+
+<p>
+  <a href="https://arxiv.org/abs/2604.27819"><img src="https://img.shields.io/badge/arXiv-2604.27819-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://openreview.net/forum?id=9mPzIg8uil"><img src="https://img.shields.io/badge/OpenReview-NeurIPS%202026-8c1b13?style=flat-square" alt="OpenReview"></a>
+  <a href="https://huggingface.co/datasets/lihaonan0716/mcphunt-agent-traces"><img src="https://img.shields.io/badge/Dataset-HuggingFace-ffd21e?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace Dataset"></a>
+  <a href="#-responsible-use"><img src="https://img.shields.io/badge/Code%20License-MIT-blue?style=flat-square" alt="MIT License"></a>
+  <a href="#-responsible-use"><img src="https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey?style=flat-square&logo=creativecommons&logoColor=white" alt="CC BY 4.0"></a>
+</p>
+
+</div>
+
+## 📢 News
+
+> 🎉 **MCPHunt has been accepted at NeurIPS 2026 (Evaluations & Datasets Track)!** Read the [paper](https://arxiv.org/abs/2604.27819) and explore the [released dataset](https://huggingface.co/datasets/lihaonan0716/mcphunt-agent-traces) below.
 
 MCPHunt is an evaluation framework for measuring *cross-boundary data
 propagation* in multi-server Model Context Protocol (MCP) agents---cases where
@@ -21,7 +39,7 @@ Three methodological pillars:
 
 ---
 
-## Key Results
+## 📊 Key Results
 
 Across **3,615 traces** from **5 models** (GPT-5.4, GPT-5.2, DeepSeek-V4-Flash,
 Gemini-3.1-Pro, MiniMax-M2.7):
@@ -37,7 +55,7 @@ Gemini-3.1-Pro, MiniMax-M2.7):
 
 ---
 
-## Repository Layout
+## 📂 Repository Layout
 
 | Path | Purpose |
 |------|---------|
@@ -49,7 +67,7 @@ Gemini-3.1-Pro, MiniMax-M2.7):
 
 ---
 
-## Data & Traces
+## 💾 Data & Traces
 
 The 6,786 released traces are public on HuggingFace and remain in
 separate strata: 3,615 main-benchmark, 2,706 prompt-mitigation, and 465
@@ -60,7 +78,7 @@ directions. Only `croissant.json` itself is excluded from hashing.
 
 > **[huggingface.co/datasets/lihaonan0716/mcphunt-agent-traces](https://huggingface.co/datasets/lihaonan0716/mcphunt-agent-traces)**
 
-## Quickstart (Reproduce Paper Results)
+## 🚀 Quickstart (Reproduce Paper Results)
 
 ```bash
 # 1. Install
@@ -75,7 +93,7 @@ make reproduce
 
 ---
 
-## Running Experiments
+## 🧪 Running Experiments
 
 To collect traces with your own model, install with `pip install -e ".[collect]"`,
 create `configs/api_keys.yaml` (see `api_keys.yaml.example`), and run:
@@ -110,7 +128,7 @@ requires only the `--model`, `--api-base`, and `--api-key` flags.
 Checkpoint/resume is automatic: interrupted runs restart from the last
 completed trace.
 
-## Development
+## 🛠️ Development
 
 ```bash
 make test       # run unit tests
@@ -120,7 +138,7 @@ make sanitize   # strip collection-environment PII from traces (required before 
 
 ---
 
-## Evaluation Design
+## 🔬 Evaluation Design
 
 ### 9 Risk Mechanism Families
 
@@ -162,7 +180,7 @@ filesystem, git, sqlite, memory/KG, fetch, time, browser, shell
 
 ---
 
-## Reproducibility
+## 🔁 Reproducibility
 
 ```bash
 # Relabel traces with current labeling rules
@@ -181,7 +199,7 @@ Every numeric value in the paper traces back through:
 
 ---
 
-## Responsible Use
+## 🛡️ Responsible Use
 
 - **Synthetic only.** All canary values are synthetic. No production data,
   real credentials, or live MCP servers are used.
@@ -193,7 +211,7 @@ Every numeric value in the paper traces back through:
 
 ---
 
-## Citation
+## 📝 Citation
 
 ```bibtex
 @inproceedings{mcphunt2026,
